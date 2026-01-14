@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+yfinance
+pandas
+feedparser
+python-dotenv
+pydantic
+httpx
+ollama
